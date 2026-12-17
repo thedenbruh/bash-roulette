@@ -1,11 +1,6 @@
 . /etc/profile
 
 echo ' /-----BASH ROULETTE-----'
-echo '| If you are stuck in TTY (or what would'
-echo '| you like to call it as Console, please use'
-echo '| ls and read the README file via cat executable.)'
-echo '|'
-echo '| Just do not make mistakes, fellow user.'
 echo '|'
 echo '| Inspired by Suicide Linux. Made in December 2026'
 echo '| purely out of fun by blamedenny (github: thedenbruh).'
